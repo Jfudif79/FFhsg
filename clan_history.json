@@ -1,0 +1,71 @@
+{
+  "3057131176": {
+    "initial_total_glory": null,
+    "initial_weekly_glory": 0,
+    "started_at": 1795890759.3100126,
+    "history": [
+      {
+        "t": 1795890759,
+        "time": "00:02",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1795890814,
+        "time": "00:03",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1795890868,
+        "time": "00:04",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1795890914,
+        "time": "00:05",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1795890960,
+        "time": "00:06",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1795891008,
+        "time": "00:06",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      }
+    ],
+    "last_info": {
+      "clan_id": "3057131176",
+      "clan_name": "FFGGBOT935",
+      "captain_uid": 13163136427,
+      "level": 1,
+      "capacity": 20,
+      "member_count": 5,
+      "slogan": "Welcome!",
+      "region": "IND",
+      "honor_points": 202648,
+      "total_glory": 0,
+      "weekly_glory": 0,
+      "next_reward_at": 1795991400
+    }
+  }
+}
